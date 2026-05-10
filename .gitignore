@@ -1,0 +1,38 @@
+## .NET
+bin/
+obj/
+*.user
+*.suo
+.vs/
+*.userprefs
+
+## Rider / JetBrains
+.idea/
+
+## VS Code
+.vscode/
+
+## Build outputs
+publish/
+out/
+
+## NuGet
+*.nupkg
+.nuget/
+
+## Secrets (never commit)
+appsettings.*.local.json
+secrets.json
+
+## Coverage
+coverage/
+TestResults/
+*.coverage
+*.coveragexml
+
+## Docker
+.dockerignore
+
+## OS
+.DS_Store
+Thumbs.db
